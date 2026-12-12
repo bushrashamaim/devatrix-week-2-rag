@@ -1,0 +1,33 @@
+SOURCE ID: MIT_DATES
+
+TITLE: MIT Academic Key Dates
+
+ACADEMIC YEAR: 2026-2027
+
+FALL TERM:
+- September 7, 2026: Labor Day.
+- September 8, 2026: Registration Day.
+- September 9, 2026: First day of classes.
+- October 12, 2026: Indigenous Peoples Day.
+- November 11, 2026: Veterans Day.
+- November 26-27, 2026: Thanksgiving holiday.
+- December 10, 2026: Last day of classes.
+- December 14-18, 2026: Final examinations.
+
+SPRING TERM:
+- January 4, 2027: IAP begins.
+- January 25-29, 2027: Spring registration week.
+- February 1, 2027: First day of classes.
+- February 15, 2027: Presidents' Day.
+- March 22-26, 2027: Spring break.
+- April 19, 2027: Patriots' Day.
+- May 11, 2027: Last day of classes.
+- May 14, 17-19, 2027: Final examinations.
+
+SUMMER SESSION:
+- June 7, 2027: First day of regular summer classes.
+- August 17, 2027: Summer session ends, including examination period.
+
+NOTE:
+MIT academic dates are subject to change.
+Students should check the official MIT Registrar website for updated information.

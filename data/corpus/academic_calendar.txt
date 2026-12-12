@@ -1,0 +1,17 @@
+SOURCE ID: MIT_CAL
+TITLE: MIT Academic Calendar
+
+The MIT Academic Calendar provides important academic dates and deadlines for students.
+
+The calendar includes:
+- First day of classes
+- Registration deadlines
+- Last day of classes
+- Final examination periods
+- Academic holidays
+- Spring break
+- Summer session
+
+Students can use the academic calendar to plan their academic activities and stay informed about important deadlines.
+
+The calendar provides separate downloads for undergraduate and graduate students.

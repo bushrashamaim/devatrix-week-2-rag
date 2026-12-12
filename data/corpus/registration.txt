@@ -1,0 +1,19 @@
+SOURCE ID: MIT_REG
+TITLE: Registration Information
+
+MIT registration is a two-step process:
+pre-registration and registration.
+
+During pre-registration, students plan their upcoming term by selecting preliminary subjects.
+
+When registration opens, students meet with their advisor to finalize their academic plans.
+
+Students must resolve registration holds before submitting their registration.
+
+Students should review registration dates and deadlines on the MIT Academic Calendar.
+
+Students can use WebSIS to pre-register for subjects.
+
+After advisor approval, students must complete their online registration.
+
+Students can review their Status of Registration Report under Academic Records in WebSIS.

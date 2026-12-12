@@ -1,0 +1,11 @@
+question_id,question,expected_source_id,expected_supported
+DEV01,How many steps are involved in MIT registration?,MIT_REG,yes
+DEV02,What happens during pre-registration?,MIT_REG,yes
+DEV03,Why should students clear registration holds?,MIT_REG,yes
+DEV04,When do Spring 2027 classes start?,MIT_DATES,yes
+DEV05,When is the first day of Fall 2026 classes?,MIT_DATES,yes
+DEV06,When is the Spring 2027 spring break?,MIT_DATES,yes
+DEV07,When does the Fall 2026 final examination period begin?,MIT_DATES,yes
+DEV08,What information does the academic calendar provide?,MIT_CAL,yes
+DEV09,What should students do when registration opens?,MIT_REG,yes
+DEV10,What is the exact tuition fee for MIT in 2027?,,no

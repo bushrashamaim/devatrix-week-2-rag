@@ -1,0 +1,11 @@
+question_id,question,expected_source_id,expected_supported
+EVAL01,Where can students pre-register for subjects?,MIT_REG,yes
+EVAL02,What report can students review after completing registration?,MIT_REG,yes
+EVAL03,What should students do before submitting their registration?,MIT_REG,yes
+EVAL04,Does MIT provide separate academic calendar downloads for undergraduate and graduate students?,MIT_CAL,yes
+EVAL05,What is the Spring 2027 registration week?,MIT_DATES,yes
+EVAL06,When does the MIT IAP session begin in January 2027?,MIT_DATES,yes
+EVAL07,When do regular Summer 2027 classes begin?,MIT_DATES,yes
+EVAL08,When does the Summer 2027 session end?,MIT_DATES,yes
+EVAL09,What is the exact MIT registration deadline for Spring 2027?,,no
+EVAL10,What is the exact cost of accommodation at MIT in 2027?,,no
